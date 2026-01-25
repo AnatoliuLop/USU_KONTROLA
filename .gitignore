@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS / Office temp files
+.DS_Store
+~$*.docx
+
+
+results/
